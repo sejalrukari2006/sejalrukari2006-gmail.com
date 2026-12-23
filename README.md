@@ -1,2 +1,4 @@
 # sejalrukari2006-gmail.com
-Aspiring Data Analyst | BSC Computer Science | Power Bi | Sql | Excel | Python 
+Currently Learning Data Analytics.
+Interested in Python,Excel,Sql and PowerBi.
+Exploring Data Visualization and insights.
