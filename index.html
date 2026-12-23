@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sejal Rukari | Data Analyst Portfolio</title>
+  <meta name="description" content="Sejal Rukari's Data Analyst portfolio, skills and projects.">
+  <style>
+    :root {
+      --bg: #f7f8fc;
+      --surface: #ffffff;
+      --text: #20243a;
+      --muted: #687086;
+      --accent: #5367d9;
+      --accent-dark: #394dbb;
+      --line: #e6e8f0;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { width: min(1000px, 90%); margin: auto; }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--line);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    nav {
+      min-height: 66px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .brand { font-weight: 800; font-size: 1.1rem; color: var(--text); }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 20px; }
+    .nav-links a { color: var(--muted); font-size: .95rem; }
+    .hero { padding: 88px 0 76px; }
+    .eyebrow {
+      color: var(--accent);
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      font-size: .78rem;
+    }
+    h1 { font-size: clamp(2.4rem, 6vw, 4.2rem); line-height: 1.1; margin: 12px 0; }
+    .hero p { max-width: 650px; color: var(--muted); font-size: 1.12rem; }
+    .button {
+      display: inline-block;
+      margin: 12px 10px 0 0;
+      padding: 11px 18px;
+      border-radius: 8px;
+      background: var(--accent);
+      color: white;
+      font-weight: 700;
+    }
+    .button:hover { background: var(--accent-dark); text-decoration: none; }
+    .button.secondary { background: white; color: var(--accent); border: 1px solid var(--line); }
+    section { padding: 48px 0; }
+    h2 { font-size: 1.8rem; margin: 0 0 18px; }
+    .intro { max-width: 720px; color: var(--muted); }
+    .skills, .projects { display: grid; gap: 16px; }
+    .skills { grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); }
+    .skill, .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 20px;
+    }
+    .skill { text-align: center; font-weight: 700; }
+    .projects { grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
+    .card h3 { margin: 0 0 8px; }
+    .card p { color: var(--muted); margin: 0 0 14px; }
+    .tag {
+      display: inline-block;
+      font-size: .8rem;
+      background: #eef0ff;
+      color: var(--accent-dark);
+      padding: 4px 9px;
+      border-radius: 20px;
+      margin: 3px 4px 3px 0;
+    }
+    .contact-box {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 24px;
+    }
+    footer { padding: 24px 0; color: var(--muted); border-top: 1px solid var(--line); font-size: .9rem; }
+    @media (max-width: 600px) {
+      nav { align-items: flex-start; flex-direction: column; padding: 14px 0; }
+      .nav-links { gap: 12px; }
+      .hero { padding: 60px 0 45px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="container">
+      <a class="brand" href="#home">Sejal Rukari</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="eyebrow">Aspiring Data Analyst</div>
+      <h1>Hi, I'm Sejal Rukari.</h1>
+      <p>
+        I am a BSc Computer Science student building my skills in data analytics.
+        I enjoy exploring data, finding useful patterns and turning information
+        into clear insights.
+      </p>
+      <a class="button" href="#projects">View My Projects</a>
+      <a class="button secondary" href="https://github.com/sejalrukari2006" target="_blank" rel="noopener">Visit My GitHub</a>
+    </section>
+
+    <section class="container" id="about">
+      <h2>About Me</h2>
+      <p class="intro">
+        I am an aspiring Data Analyst from Pune, Maharashtra, with an academic
+        background in Computer Science. I am currently developing practical
+        skills in Python, SQL, Excel and Power BI, and applying them through
+        beginner-friendly data analysis projects.
+      </p>
+    </section>
+
+    <section class="container" id="skills">
+      <h2>My Skills</h2>
+      <div class="skills">
+        <div class="skill">Python</div>
+        <div class="skill">Pandas</div>
+        <div class="skill">SQL</div>
+        <div class="skill">Excel</div>
+        <div class="skill">Power BI</div>
+        <div class="skill">Data Analysis</div>
+      </div>
+    </section>
+
+    <section class="container" id="projects">
+      <h2>My Projects</h2>
+      <p class="intro">Here are the projects I am working on and plan to showcase.</p>
+      <div class="projects">
+        <article class="card">
+          <h3>Banking Transaction &amp; Spending Pattern Analysis</h3>
+          <p>
+            Main portfolio project: analyse transaction history, understand
+            spending patterns, compare monthly expenses and explore unusual
+            transactions.
+          </p>
+          <span class="tag">Python</span><span class="tag">Pandas</span>
+          <span class="tag">Excel</span><span class="tag">Power BI</span>
+          <p><em>Project repository link will be added here.</em></p>
+        </article>
+
+        <article class="card">
+          <h3>E-commerce Sales Analysis</h3>
+          <p>
+            Explore sales data to identify top-selling products, revenue trends
+            and customer purchasing patterns.
+          </p>
+          <span class="tag">Excel</span><span class="tag">Power BI</span>
+          <p><em>Project repository link will be added here.</em></p>
+        </article>
+
+        <article class="card">
+          <h3>Sales Dashboard</h3>
+          <p>
+            Create a simple dashboard to summarise sales performance using
+            charts, key metrics and interactive filters.
+          </p>
+          <span class="tag">Power BI</span><span class="tag">Data Visualisation</span>
+          <p><em>Project repository link will be added here.</em></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="container" id="contact">
+      <h2>Contact</h2>
+      <div class="contact-box">
+        <p class="intro">
+          I am open to learning opportunities, projects and connecting with
+          people in the data analytics field.
+        </p>
+        <p><strong>GitHub:</strong> <a href="https://github.com/sejalrukari2006" target="_blank" rel="noopener">github.com/sejalrukari2006</a></p>
+        <p><strong>LinkedIn:</strong> Add your LinkedIn profile link here.</p>
+        <p><strong>Email:</strong> Add your professional email address here.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© 2026 Sejal Rukari. Built with HTML and CSS.</div>
+  </footer>
+</body>
+</html>
